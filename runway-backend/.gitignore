@@ -1,0 +1,6 @@
+node_modules/
+dist/
+coverage/
+.env
+# Review data synced from App Store RSS (runtime only)
+storage/reviews/

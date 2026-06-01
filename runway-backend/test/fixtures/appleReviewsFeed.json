@@ -1,0 +1,20 @@
+{
+  "feed": {
+    "entry": [
+      {
+        "id": { "label": "1234567890" },
+        "content": { "label": "Great app" },
+        "author": { "name": { "label": "John Doe" } },
+        "im:rating": { "label": "5" },
+        "updated": { "label": "2026-05-26T12:00:00-07:00" }
+      },
+      {
+        "id": { "label": "9876543210" },
+        "content": { "label": "Needs work" },
+        "author": { "name": { "label": "Jane Smith" } },
+        "im:rating": { "label": "2" },
+        "updated": { "label": "2026-05-25T10:00:00-07:00" }
+      }
+    ]
+  }
+}
